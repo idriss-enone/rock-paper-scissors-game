@@ -48,12 +48,12 @@
 
             <div class="choice">
                 <p class="sr-only">Player</p>
-                <div id="player-choice"><img src="assets/paper.png" alt="Player chose Paper"></div>
+                <div id="player-choice"></div>
             </div>
 
             <div class="choice">
                 <p class="sr-only">Computer</p>
-                <div id="computer-choice"><img src="assets/paper.png" alt="Computer chose Paper"></div>
+                <div id="computer-choice"></div>
             </div>
         </section>
 
@@ -72,14 +72,15 @@
 
         <section aria-labelledby="results-title" class="results-container">
             <h2 id="results-title" class="sr-only">Game Results</h2>
-            <p id="results-msg" aria-live="polite">Results</p>
-            <p id="winner-msg" aria-live="assertive">Results</p>
+            <p id="results-msg" aria-live="polite"></p>
+            <p id="winner-msg" aria-live="assertive"></p>
             <button class="btn" id="reset-game-btn">Play again?</button>
 
         </section>
 
 
     </main>
+    <script src="script.js"></script>
 </body>
 
 </html>
